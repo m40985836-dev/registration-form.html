@@ -1,0 +1,164 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+
+    <h1>User Registration</h1>
+
+    <form action="/register" method="POST" enctype="multipart/form-data">
+
+        <!-- ======================================= -->
+        <!-- TODO 1: مجموعة المعلومات الشخصية -->
+        <!-- ======================================= -->
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <div>
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" value="Mariam Barhoum" required minlength="3">
+            </div>
+
+            <br>
+
+            <div>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" value="m40985836@gmail.com" required>
+            </div>
+
+            <br>
+
+            <div>
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" value="M1234567" required minlength="8">
+            </div>
+
+            <br>
+
+            <div>
+                <label for="confirm-password">Confirm Password:</label>
+                <input type="password" id="confirm-password" name="confirm-password" value="M1234567" required minlength="8">
+            </div>
+
+            <br>
+
+            <div>
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob" value="2004-02-17" required>
+            </div>
+        </fieldset>
+
+        <br><br>
+
+        <!-- ======================================= -->
+        <!-- TODO 2: مجموعة معلومات التواصل -->
+        <!-- ======================================= -->
+        <fieldset>
+            <legend>Contact Information</legend>
+
+            <div>
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" value="059-829-8391" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" title="Format: 059-829-8391">
+            </div>
+
+            <br>
+
+            <div>
+                <label for="address">Address:</label>
+                <textarea id="address" name="address" rows="3" cols="40">Al-Remal Street, Near Central Park</textarea>
+            </div>
+
+            <br>
+
+            <div>
+                <label for="city">City:</label>
+                <select id="city" name="city">
+                    <option value="">-- Select City --</option>
+                    <option value="gaza" selected>Gaza</option>
+                    <option value="khan-younis">Khan Younis</option>
+                    <option value="rafah">Rafah</option>
+                    <option value="deir-al-balah">Deir al-Balah</option>
+                    <option value="jabalia">Jabalia</option>
+                </select>
+            </div>
+        </fieldset>
+
+        <br><br>
+
+        <!-- ======================================= -->
+        <!-- TODO 3: مجموعة التفضيلات -->
+        <!-- ======================================= -->
+        <fieldset>
+            <legend>Preferences</legend>
+
+            <div>
+                <span>Gender:</span>
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="female" checked>
+                <label for="female">Female</label>
+            </div>
+
+            <br>
+
+            <div>
+                <span>Interests:</span>
+                <input type="checkbox" id="coding" name="interests" value="coding" checked>
+                <label for="coding">Coding</label>
+
+                <input type="checkbox" id="design" name="interests" value="design" checked>
+                <label for="design">Design</label>
+
+                <input type="checkbox" id="gaming" name="interests" value="gaming">
+                <label for="gaming">Gaming</label>
+
+                <input type="checkbox" id="reading" name="interests" value="reading" checked>
+                <label for="reading">Reading</label>
+
+                <input type="checkbox" id="sports" name="interests" value="sports">
+                <label for="sports">Sports</label>
+            </div>
+
+            <br>
+
+            <div>
+                <label for="skill">Skill Level (1-10):</label>
+                <input type="range" id="skill" name="skill" min="1" max="10" value="8">
+            </div>
+        </fieldset>
+
+        <br><br>
+
+        <!-- ======================================= -->
+        <!-- TODO 4: الصورة الشخصية -->
+        <!-- ======================================= -->
+        <div>
+            <label for="photo">Profile Picture:</label>
+            <input type="file" id="photo" name="photo" accept="image/*">
+        </div>
+
+        <br>
+
+        <!-- ======================================= -->
+        <!-- TODO 5: الشروط والأزرار -->
+        <!-- ======================================= -->
+        <div>
+            <input type="checkbox" id="terms" name="terms" checked required>
+            <label for="terms">I agree to the Terms and Conditions</label>
+        </div>
+
+        <br>
+
+        <div>
+            <button type="submit">Register</button>
+            <button type="reset">Clear Form</button>
+        </div>
+
+    </form>
+
+</body>
+</html>
